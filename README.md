@@ -253,6 +253,10 @@ lib/
 
 🔗 **[claimgraph-ai.vercel.app](https://claimgraph-ai.vercel.app)**
 
+## Screen Recording
+
+🎥 **[Watch Demo Recording](https://drive.google.com/file/d/1ZjBsZCIYBC23sxsxyLixaNv045ej07KQ/view?usp=sharing)**
+
 ---
 
 ## Roadmap — AI Features
