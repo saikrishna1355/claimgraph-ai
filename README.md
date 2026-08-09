@@ -241,19 +241,17 @@ lib/
 ### Claim Investigation
 ![Investigation](screenshots/investigate.png)
 
-### Connection Graph
-![Graph](screenshots/graph.png)
-
 ### Fraud Ring Alert
 ![Fraud Ring](screenshots/fraud-ring.png)
+
+### Connection Graph
+![Graph](screenshots/graph.png)
 
 ---
 
 ## Live Demo
 
 🔗 **[claimgraph-ai.vercel.app](https://claimgraph-ai.vercel.app)**
-
-> Keep the CognoDB instance running — the demo connects to a live database.
 
 ---
 
